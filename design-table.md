@@ -32,7 +32,7 @@ erDiagram
     SERIAL driver_id FK
     VARCHAR(200) pickup
     VARCHAR(200) destination
-    DECIMAL price
+    NUMERIC price
     TIMESTAMP order_time
     VARCHAR(10) order_status
  }
